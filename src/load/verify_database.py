@@ -6,7 +6,7 @@ def verify_database():
 
     print("VERIFYING SQLITE DATABASE")
     print("=" * 40)
-
+    
     with engine.connect() as connection:
 
         # Total products

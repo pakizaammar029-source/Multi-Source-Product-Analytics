@@ -7,6 +7,7 @@ RAW_DIR = BASE_DIR / "data" / "raw"
 
 def inspect_json(filename, source_name):
 
+
     file_path = RAW_DIR / filename
 
     with open(file_path, "r", encoding="utf-8") as file:

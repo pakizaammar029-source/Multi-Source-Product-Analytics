@@ -1,4 +1,5 @@
 # Python environments
+env
 venv/
 .venv/
 

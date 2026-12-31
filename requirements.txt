@@ -1,4 +1,11 @@
+
 streamlit
 pandas
 plotly
 streamlit-option-menu
+numpy
+requests
+pydantic
+sqlalchemy
+matplotlib
+seaborn
